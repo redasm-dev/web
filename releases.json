@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 29744780,
         "digest": "sha256:cedfa6216f47edd708feb05afc110d468252a6103cedbc0aacca48a5f66f4d1b",
-        "download_count": 16,
+        "download_count": 17,
         "created_at": "2026-11-24T15:34:58Z",
         "updated_at": "2026-11-24T15:35:00Z",
         "browser_download_url": "https://github.com/redasm-dev/redasm/releases/download/v4.0.0-beta4/REDasm-4.0.0-beta4-arm64.dmg"
@@ -176,7 +176,7 @@
         "state": "uploaded",
         "size": 32825814,
         "digest": "sha256:bf258189ebaf2c68d34bc466ba44fcfefd2446c366164ad9a9434776680e6f6a",
-        "download_count": 17,
+        "download_count": 18,
         "created_at": "2026-11-24T15:34:58Z",
         "updated_at": "2026-11-24T15:34:59Z",
         "browser_download_url": "https://github.com/redasm-dev/redasm/releases/download/v4.0.0-beta4/REDasm-4.0.0-beta4-universal.dmg"
@@ -212,7 +212,7 @@
         "state": "uploaded",
         "size": 99,
         "digest": "sha256:a09a1dc5a43ff88503a64c4bb849bae7904ff7d96d7d748179079056ba8316fd",
-        "download_count": 11,
+        "download_count": 12,
         "created_at": "2026-11-24T15:34:58Z",
         "updated_at": "2026-11-24T15:34:59Z",
         "browser_download_url": "https://github.com/redasm-dev/redasm/releases/download/v4.0.0-beta4/REDasm-4.0.0-beta4-universal.dmg.sha256"
@@ -284,7 +284,7 @@
         "state": "uploaded",
         "size": 25793358,
         "digest": "sha256:289a99190df21368ff4178f48fc2ae71baf2a751990f14c688d1ed328547523f",
-        "download_count": 163,
+        "download_count": 169,
         "created_at": "2026-11-24T15:34:58Z",
         "updated_at": "2026-11-24T15:35:00Z",
         "browser_download_url": "https://github.com/redasm-dev/redasm/releases/download/v4.0.0-beta4/REDasm-4.0.0-beta4-windows-x86_64.zip"
@@ -320,7 +320,7 @@
         "state": "uploaded",
         "size": 104,
         "digest": "sha256:cffd02d2816c2221cc6aa0463ee0008fa9e6106619f39a201309c825699f392c",
-        "download_count": 17,
+        "download_count": 18,
         "created_at": "2026-11-24T15:34:58Z",
         "updated_at": "2026-11-24T15:34:58Z",
         "browser_download_url": "https://github.com/redasm-dev/redasm/releases/download/v4.0.0-beta4/REDasm-4.0.0-beta4-windows-x86_64.zip.sha256"
@@ -356,7 +356,7 @@
         "state": "uploaded",
         "size": 833,
         "digest": "sha256:6cd8710f75742ee23a723f92dccf19850828bb8eae41a27a519008dab59efb37",
-        "download_count": 9,
+        "download_count": 10,
         "created_at": "2026-11-24T15:34:58Z",
         "updated_at": "2026-11-24T15:34:58Z",
         "browser_download_url": "https://github.com/redasm-dev/redasm/releases/download/v4.0.0-beta4/REDasm-4.0.0-beta4-windows-x86_64.zip.sha256.asc"
@@ -392,7 +392,7 @@
         "state": "uploaded",
         "size": 34638328,
         "digest": "sha256:0ffe49cba22d4bab5c70d97cccfb1b448e719f4aac753f5113dbd5204ff80b93",
-        "download_count": 51,
+        "download_count": 54,
         "created_at": "2026-11-24T15:34:58Z",
         "updated_at": "2026-11-24T15:35:00Z",
         "browser_download_url": "https://github.com/redasm-dev/redasm/releases/download/v4.0.0-beta4/REDasm-4.0.0-beta4-x86_64.AppImage"
@@ -2536,7 +2536,7 @@
         "state": "uploaded",
         "size": 49462548,
         "digest": null,
-        "download_count": 2430,
+        "download_count": 2433,
         "created_at": "2021-05-16T16:06:16Z",
         "updated_at": "2021-05-16T16:06:46Z",
         "browser_download_url": "https://github.com/redasm-dev/redasm/releases/download/v2.1.1/REDasm_2.1.1_Windows_x86_64.zip"
