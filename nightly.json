@@ -2,27 +2,27 @@
   "total_count": 203,
   "workflow_runs": [
     {
-      "id": 51487525698,
+      "id": 51705961282,
       "name": "Nightly",
-      "node_id": "WFR_kwLOSvFxCM8AAAAL_OVLQg",
+      "node_id": "WFR_kwLOSvFxCM8AAAAMCepbQg",
       "head_branch": "master",
       "head_sha": "e5ae3b7b841bd5399bb5ef542c37b8a6a584788b",
       "path": ".github/workflows/nightly.yml",
       "display_title": "Nightly",
-      "run_number": 209,
+      "run_number": 210,
       "event": "workflow_dispatch",
       "status": "completed",
-      "conclusion": "failure",
+      "conclusion": "success",
       "workflow_id": 289981595,
-      "check_suite_id": 139124432502,
-      "check_suite_node_id": "CS_kwDOSvFxCM8AAAAgZHZedg",
-      "url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51487525698",
-      "html_url": "https://github.com/redasm-dev/workspace/actions/runs/51487525698",
+      "check_suite_id": 139737340978,
+      "check_suite_node_id": "CS_kwDOSvFxCM8AAAAgiP6cMg",
+      "url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51705961282",
+      "html_url": "https://github.com/redasm-dev/workspace/actions/runs/51705961282",
       "pull_requests": [
 
       ],
-      "created_at": "2026-12-24T02:00:44Z",
-      "updated_at": "2026-12-24T02:16:10Z",
+      "created_at": "2026-12-25T02:00:43Z",
+      "updated_at": "2026-12-25T02:16:02Z",
       "actor": {
         "login": "Dax89",
         "id": 1503603,
@@ -47,6 +47,11 @@
       "run_attempt": 1,
       "referenced_workflows": [
         {
+          "path": "redasm-dev/workspace/.github/workflows/build-linux.yml@e5ae3b7b841bd5399bb5ef542c37b8a6a584788b",
+          "sha": "e5ae3b7b841bd5399bb5ef542c37b8a6a584788b",
+          "ref": "refs/heads/master"
+        },
+        {
           "path": "redasm-dev/workspace/.github/workflows/build-windows.yml@e5ae3b7b841bd5399bb5ef542c37b8a6a584788b",
           "sha": "e5ae3b7b841bd5399bb5ef542c37b8a6a584788b",
           "ref": "refs/heads/master"
@@ -55,14 +60,9 @@
           "path": "redasm-dev/workspace/.github/workflows/build-macos.yml@e5ae3b7b841bd5399bb5ef542c37b8a6a584788b",
           "sha": "e5ae3b7b841bd5399bb5ef542c37b8a6a584788b",
           "ref": "refs/heads/master"
-        },
-        {
-          "path": "redasm-dev/workspace/.github/workflows/build-linux.yml@e5ae3b7b841bd5399bb5ef542c37b8a6a584788b",
-          "sha": "e5ae3b7b841bd5399bb5ef542c37b8a6a584788b",
-          "ref": "refs/heads/master"
         }
       ],
-      "run_started_at": "2026-12-24T02:00:44Z",
+      "run_started_at": "2026-12-25T02:00:43Z",
       "triggering_actor": {
         "login": "Dax89",
         "id": 1503603,
@@ -84,12 +84,12 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "jobs_url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51487525698/jobs",
-      "logs_url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51487525698/logs",
-      "check_suite_url": "https://api.github.com/repos/redasm-dev/workspace/check-suites/139124432502",
-      "artifacts_url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51487525698/artifacts",
-      "cancel_url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51487525698/cancel",
-      "rerun_url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51487525698/rerun",
+      "jobs_url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51705961282/jobs",
+      "logs_url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51705961282/logs",
+      "check_suite_url": "https://api.github.com/repos/redasm-dev/workspace/check-suites/139737340978",
+      "artifacts_url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51705961282/artifacts",
+      "cancel_url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51705961282/cancel",
+      "rerun_url": "https://api.github.com/repos/redasm-dev/workspace/actions/runs/51705961282/rerun",
       "previous_attempt_url": null,
       "workflow_url": "https://api.github.com/repos/redasm-dev/workspace/actions/workflows/289981595",
       "head_commit": {

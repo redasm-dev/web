@@ -1,16 +1,16 @@
 # REDasm Download Statistics
 
-> Last updated: 2026-12-24 (data fetched daily at 04:00 UTC)
+> Last updated: 2026-12-25 (data fetched daily at 04:00 UTC)
 
 ## Windows
 
-![Windows Downloads](charts/downloads_windows.png?v=202612240401)
+![Windows Downloads](charts/downloads_windows.png?v=202612250401)
 ## Linux
 
-![Linux Downloads](charts/downloads_linux.png?v=202612240401)
+![Linux Downloads](charts/downloads_linux.png?v=202612250401)
 ## macOS
 
-![macOS Downloads](charts/downloads_macos.png?v=202612240401)
+![macOS Downloads](charts/downloads_macos.png?v=202612250401)
 
 ## Totals
 
@@ -18,5 +18,5 @@
 |---------|----------|------- | ------- | -------|-------|
 | v4.0.0-beta2 | 2026-08-05 | 120 | 61 | 0 | 181 |
 | v4.0.0-beta3 | 2026-09-02 | 526 | 260 | 0 | 786 |
-| v4.0.0-beta4 | 2026-11-24 | 211 | 63 | 63 | 337 |
-| **All** | | **857** | **384** | **63** | **1304** |
+| v4.0.0-beta4 | 2026-11-24 | 220 | 65 | 65 | 350 |
+| **All** | | **866** | **386** | **65** | **1317** |
