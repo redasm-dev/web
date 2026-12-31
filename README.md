@@ -4,13 +4,13 @@
 
 ## Windows
 
-![Windows Downloads](charts/downloads_windows.png?v=202612310401)
+![Windows Downloads](charts/downloads_windows.png?v=202612311154)
 ## Linux
 
-![Linux Downloads](charts/downloads_linux.png?v=202612310401)
+![Linux Downloads](charts/downloads_linux.png?v=202612311154)
 ## macOS
 
-![macOS Downloads](charts/downloads_macos.png?v=202612310401)
+![macOS Downloads](charts/downloads_macos.png?v=202612311154)
 
 ## Totals
 
@@ -18,5 +18,5 @@
 |---------|----------|------- | ------- | -------|-------|
 | v4.0.0-beta2 | 2026-08-05 | 120 | 61 | 0 | 181 |
 | v4.0.0-beta3 | 2026-09-02 | 527 | 261 | 0 | 788 |
-| v4.0.0-beta4 | 2026-11-24 | 288 | 77 | 79 | 444 |
-| **All** | | **935** | **399** | **79** | **1413** |
+| v4.0.0-beta4 | 2026-11-24 | 289 | 77 | 79 | 445 |
+| **All** | | **936** | **399** | **79** | **1414** |
